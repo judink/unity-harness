@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "com.youngwoocho02.unity-cli-connector": "https://github.com/youngwoocho02/unity-cli.git?path=unity-connector",
+    "com.codex.unity-harness": "https://github.com/judink/unity-harness.git?path=packages/com.codex.unity-harness"
+  }
+}

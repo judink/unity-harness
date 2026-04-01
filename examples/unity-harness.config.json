@@ -1,0 +1,46 @@
+{
+  "unityCli": {
+    "command": "unity-cli",
+    "project": null,
+    "timeoutMs": 120000
+  },
+  "checks": {
+    "status": true,
+    "console": {
+      "enabled": true,
+      "types": [
+        "error",
+        "warning",
+        "log"
+      ],
+      "lines": 60
+    },
+    "editModeTests": {
+      "enabled": true,
+      "filter": ""
+    },
+    "playModeTests": {
+      "enabled": false,
+      "filter": ""
+    },
+    "custom": [
+      {
+        "name": "runtime_snapshot",
+        "enabled": false,
+        "argv": [
+          "unity-cli",
+          "capture_runtime_snapshot"
+        ]
+      },
+      {
+        "name": "screenshot",
+        "enabled": false,
+        "argv": [
+          "unity-cli",
+          "screenshot"
+        ]
+      }
+    ]
+  }
+}
+

@@ -1,0 +1,7 @@
+[mcp_servers.unity_harness]
+command = "node"
+args = ["C:\\Users\\siyoon\\Documents\\codexharness\\dist\\mcp\\server.js"]
+
+[mcp_servers.unity_harness.env]
+UNITY_HARNESS_CWD = "C:\\Users\\siyoon\\Documents\\codexharness"
+

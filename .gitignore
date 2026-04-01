@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.unity-harness/
+coverage/
+*.log
+*.tmp
+

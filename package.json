@@ -1,0 +1,47 @@
+{
+  "name": "unity-harness",
+  "version": "0.1.0",
+  "description": "Open-source Codex-friendly game development harness for Unity projects powered by unity-cli.",
+  "license": "MIT",
+  "bin": {
+    "unity-harness": "dist/cli.js",
+    "unity-harness-mcp": "dist/mcp/server.js"
+  },
+  "files": [
+    "dist",
+    "docs",
+    "packages",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "unity",
+    "codex",
+    "harness",
+    "game-dev",
+    "unity-cli",
+    "automation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/config.test.js dist/test/report.test.js dist/test/unity-cli.test.js dist/test/codex-config.test.js dist/test/doctor.test.js dist/test/verify-workflow.test.js",
+    "start": "node dist/cli.js",
+    "mcp": "node dist/mcp/server.js",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^24.5.2",
+    "typescript": "^5.9.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/judink/unity-harness.git"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^4.3.6"
+  }
+}
